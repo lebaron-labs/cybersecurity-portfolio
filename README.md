@@ -3,7 +3,7 @@ Hands-on cybersecurity and networking projects I've done in my homelab and throu
 
 ## Flagship Project
 
-### [Enterprise Home SOC Capstone](enterprise-soc-capstone/)
+### [Enterprise Home SOC Capstone](soc-capstone/)
 
 **Status:** In Progress | Phase 3 Completed
 
@@ -22,6 +22,6 @@ An independently developed enterprise cybersecurity environment designed to demo
 
 **Current Focus:** Transitioning into controlled attack-and-defend exercises.
 
-[View Project Documentation](enterprise-soc-capstone/)
+[View Project Documentation](soc-capstone/)
 
 ---
