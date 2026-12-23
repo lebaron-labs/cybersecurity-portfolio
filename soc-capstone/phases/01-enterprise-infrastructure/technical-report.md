@@ -193,12 +193,24 @@ The implemented infrastructure established the functional baseline required for 
 
 ## 11. Supporting Projects and Evidence
 
-The following independently documented portfolio projects provide additional implementation details and supporting evidence:
+### Infrastructure
+- [Proxmox Host Summary](photos/proxmox-summary.png)
+- [Virtual Network Bridges](photos/network-bridges.png)
+- [Centralized NAS Storage](photos/nas-storage.png)
 
-- Enterprise Homelab Infrastructure.
-- Active Directory Administration and Role-Based Access Control.
+### Active Directory and Access Control
+- [Active Directory Organizational Units](photos/active-directory.png)
+- [Security Group Structure](photos/ad-ou-group-structure.png)
+- [Delegation of Control](photos/admin-delegation-of-control.jpg)
+- [Administrator Permission Test](photos/rbac-local-admin-allowed.png)
+- [Standard User Permission Denial](photos/rbac-standard-user-denied.png)
 
-Supporting evidence includes virtualization configuration, organizational structures, security groups, domain membership, delegated administration, network configuration, and permission validation.
+Infrastructure screenshots reflect the environment as of December 22, 2026. Historical RBAC screenshots document earlier implementation and validation.
+
+### Related Portfolio Projects
+- [Enterprise Homelab Infrastructure](../../../enterprise-homelab)
+- [Active Directory Administration and RBAC](../../../active-directory-rbac-lab)
+
 
 ## 12. Conclusion
 
